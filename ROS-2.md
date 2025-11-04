@@ -28,7 +28,7 @@ docker image build --no-cache -t ws_asrl_rome .
 rocker --ssh --x11 --devices /dev/ttyUSB0 /dev/ttyACM1 --name asrl_rome ws_asrl_rome bash
 ```
 
-## Build the Ros2 Enviroment for Gazbeo
+## Build the ROS 2 Enviroment for Gazbeo
 ```
 source /opt/ros/jazzy/setup.bash
 colcon build
@@ -46,7 +46,7 @@ source /opt/ros/jazzy/setup.bash
 ros2 run teleop_twist_keyboard teleop_twist_keyboard --ros-args -p stamped:=true
 ```
 
-## Build the Ros2 Enviroment for Physical Base
+## Build the ROS 2 Enviroment for Ground Vehicle
 
 Step 1: Open the Arduino IDE and connect to board.
 
