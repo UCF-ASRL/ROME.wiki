@@ -1,5 +1,5 @@
-# ASRL ROME Project ROS2 Implementation
-Website [https://mae.ucf.edu/ASRL/robotics/]
+# ASRL ROME Project ROS 2 Implementation
+[[Website](mae.ucf.edu/ASRL)]
 
 ## Description
 TODO
