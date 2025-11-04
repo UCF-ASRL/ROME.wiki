@@ -1,5 +1,5 @@
 # ASRL ROME Project ROS 2 Implementation
-[[ASRL Website](https://mae.ucf.edu/ASRL/robotics/)]
+[ASRL Website](https://mae.ucf.edu/ASRL/robotics/)
 
 ## Description
 TODO
@@ -11,9 +11,9 @@ Email: ba379142@ucf.edu
 
 # Setup
 ## Docker Image
-[[Install Docker](https://docs.docker.com/install/)]
+[Install Docker](https://docs.docker.com/install/)
 
-[[Install Rocker](https://github.com/osrf/rocker)]
+[Install Rocker](https://github.com/osrf/rocker)
 
 ## Build the Docker Container
 ```
