@@ -5,7 +5,7 @@ Website [https://mae.ucf.edu/ASRL/robotics/]
 TODO
 
 ## Maintainer
-Ros2 setup created by Bastian Weiss
+ROS 2 setup created by Bastian Weiss
 
 Email: ba379142@ucf.edu
 
