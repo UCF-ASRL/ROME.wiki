@@ -1,8 +1,4 @@
 # ASRL ROME Project ROS 2 Implementation
-[ASRL Website](https://mae.ucf.edu/ASRL/robotics/)
-
-## Description
-TODO
 
 ## Maintainer
 ROS 2 setup created by Bastian Weiss
